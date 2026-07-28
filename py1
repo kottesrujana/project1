@@ -1,13 +1,15 @@
 students = []
 
 def add_student():
-    roll = input("Enter Roll Number: ")
+     
     name = input("Enter Student Name: ")
+    roll = input("Enter Roll Number: ")
     marks = float(input("Enter Marks: "))
 
     student = {
-        "Roll": roll,
+        
         "Name": name,
+        "Roll": roll,
         "Marks": marks
     }
 
